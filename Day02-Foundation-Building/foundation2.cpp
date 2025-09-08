@@ -68,6 +68,7 @@ lli binpow(lli base, lli expo){
 	Small Observation     
       
       
+      TC -> #S(1 + #T)
 */
 
 

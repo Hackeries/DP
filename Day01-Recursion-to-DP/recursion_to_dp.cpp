@@ -67,6 +67,7 @@ lli binpow(lli base, lli expo){
 /*
     Small Observation     
       
+    always try to solve for one case and build rec function for it
       
 */
 

@@ -107,7 +107,7 @@ lli binpow(lli base, lli expo){
     Check :- time & count check
     Move :- take / not take the item
     
-    
+    think harder
 */
 
 
